@@ -1,0 +1,25 @@
+# ===== Keil 编译产物 =====
+Objects/
+Listings/
+*.obj
+*.lst
+*.m51
+*.omf
+*.lnp
+*.hex
+*.map
+*.sbr
+*.build_log.htm
+*.dep
+*.uvoptx
+*.uvguix.*
+
+# ===== 建模 / 加工导出的中间文件 =====
+*.gcode
+*.stl
+*.3mf
+
+# ===== 系统垃圾 =====
+Thumbs.db
+desktop.ini
+.DS_Store
