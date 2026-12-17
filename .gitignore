@@ -23,3 +23,11 @@ Listings/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# ---- analysis artifacts (regenerable, do not commit) ----
+assets/
+shared/*.png
+
+# ---- Keil per-user files ----
+*.uvopt
+firmware/build_log.txt
